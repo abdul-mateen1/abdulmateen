@@ -28,24 +28,24 @@ const skills = [
 
 const experience = [
   {
-    role: "[Software Engineer Intern]",
-    company: "[Company Name]",
-    duration: "[Jun 2024 – Sep 2024]",
-    bullets: [
-      "Built and shipped [feature] used by [X] users.",
-      "Improved [metric] by [Y]% through [technique].",
-      "Collaborated with a team of [N] engineers using agile workflows.",
-    ],
+    role: "[No prior experience]",
+    // company: "[Company Name]",
+    // duration: "[Jun 2024 – Sep 2024]",
+    // bullets: [
+    //   "Built and shipped [feature] used by [X] users.",
+    //   "Improved [metric] by [Y]% through [technique].",
+    //   "Collaborated with a team of [N] engineers using agile workflows.",
+    // ],
   },
-  {
-    role: "[Freelance Developer]",
-    company: "[Self-employed]",
-    duration: "[2023 – Present]",
-    bullets: [
-      "Delivered [N] client websites end-to-end.",
-      "Owned design, implementation, and deployment.",
-    ],
-  },
+  // {
+  //   role: "[Freelance Developer]",
+  //   company: "[Self-employed]",
+  //   duration: "[2023 – Present]",
+  //   bullets: [
+  //     "Delivered [N] client websites end-to-end.",
+  //     "Owned design, implementation, and deployment.",
+  //   ],
+  // },
 ];
 
 function About() {
@@ -105,14 +105,14 @@ function About() {
             <li key={x.role} className="rounded-2xl border border-border bg-card p-6 shadow-[var(--shadow-card)]">
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <h3 className="text-lg font-semibold text-foreground">{x.role}</h3>
-                <span className="text-sm text-muted-foreground">{x.duration}</span>
+                {/* <span className="text-sm text-muted-foreground">{x.duration}</span> */}
               </div>
-              <p className="mt-1 text-sm text-primary">{x.company}</p>
+              {/* <p className="mt-1 text-sm text-primary">{x.company}</p>
               <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-muted-foreground">
                 {x.bullets.map((b) => (
                   <li key={b}>{b}</li>
                 ))}
-              </ul>
+              </ul> */}
             </li>
           ))}
         </ol>

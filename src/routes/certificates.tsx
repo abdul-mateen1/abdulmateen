@@ -5,6 +5,7 @@ import c1 from "../assets/c1.png";
 import c2 from "../assets/c2.png";
 import c3 from "../assets/c3.png";
 import c4 from "../assets/c4.png";
+import c5 from "../assets/c5.png";
 
 export const Route = createFileRoute("/certificates")({
   head: () => ({
@@ -62,6 +63,14 @@ const defaults: Certificate[] = [
     date: "2026",
     type: "image",
     file: c4,
+  },
+  {
+    id: "seed-5",
+    title: "AI Fundamentals",
+    issuer: "Google",
+    date: "2026",
+    type: "image",
+    file: c5,
   },
 ];
 
