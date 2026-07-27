@@ -57,7 +57,7 @@ function Index() {
           <div className="relative">
             <div className="absolute inset-0 -z-10 translate-x-4 translate-y-4 rounded-3xl bg-primary/20" />
             <div className="flex h-72 w-72 items-center justify-center rounded-3xl border border-border bg-card text-6xl font-semibold text-primary shadow-[var(--shadow-soft)] md:h-80 md:w-80">
-              YN
+              AM
             </div>
           </div>
         </div>
