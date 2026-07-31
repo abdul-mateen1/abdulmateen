@@ -6,12 +6,17 @@ import c2 from "../assets/c2.png";
 import c3 from "../assets/c3.png";
 import c4 from "../assets/c4.png";
 import c5 from "../assets/c5.png";
+import c6 from "../assets/c6.png";
+import c7 from "../assets/c7.png";
+import c8 from "../assets/c8.png";
+
+
 
 export const Route = createFileRoute("/certificates")({
   head: () => ({
     meta: [
       { title: "Certificates — Abdul Mateen" },
-      { name: "description", content: "Certifications, courses, and awards earned by Abdul Mateen." },
+      { name: "description", content:"Certifications, courses, and awards earned by Abdul Mateen." },
       { property: "og:title", content: "Certificates — Abdul Mateen" },
       { property: "og:description", content: "Certifications, courses, and awards earned by Abdul Mateen." },
     ],
@@ -72,6 +77,31 @@ const defaults: Certificate[] = [
     type: "image",
     file: c5,
   },
+  {
+    id: "seed-6",
+    title: "AI for Brainstorming and Planning",
+    issuer: "Google",
+    date: "2026",
+    type: "image",
+    file: c6,
+  },
+  {
+    id: "seed-7",
+    title: "AI for Reasearch and Insights",
+    issuer: "Google",
+    date: "2026",
+    type: "image",
+    file: c7,
+  },
+  {
+    id: "seed-8",
+    title: "C# Programming Fundamentals and Development Environment",
+    issuer: "Microsoft",
+    date: "2026",
+    type: "image",
+    file: c8,
+  },
+
 ];
 
 const STORAGE_KEY = "portfolio.certificates.uploads.v1"; // only stores user uploads now
