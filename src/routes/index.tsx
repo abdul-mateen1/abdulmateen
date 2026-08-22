@@ -1,6 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, Download, Github, Linkedin, Mail, Twitter } from "lucide-react";
+import { DottedGlowBackground } from "@/components/ui/dotted-glow-background";
+import { BackgroundLines } from "@/components/ui/background-lines";
+import { CometCard } from "@/components/ui/comet-card";
+import { StarsBackground } from "@/components/ui/stars-background";
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -8,14 +12,21 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
+    <main>
+      <StarsBackground></StarsBackground>
+    <BackgroundLines>
     <section className="relative overflow-hidden">
+      
       <div className="mx-auto grid max-w-6xl gap-12 px-6 py-20 md:grid-cols-[1.3fr_1fr] md:py-28">
         <div className="animate-fade-up">
           <span className="inline-flex items-center rounded-full border border-border bg-card px-3 py-1 text-xs font-medium text-muted-foreground">
             Available for new opportunities
           </span>
           <h1 className="mt-6 text-5xl font-semibold leading-[1.05] text-foreground md:text-6xl">
-            Hi, I'm <span className="text-primary">Abdul Mateen</span>.
+            Hi, I'm 
+            {/* <Cover> */}
+            <span className="text-primary"> Abdul Mateen</span>.
+            {/* </Cover> */}
             <br />I build thoughtful software.
           </h1>
           <p className="mt-6 max-w-xl text-lg text-muted-foreground">
@@ -55,22 +66,25 @@ function Index() {
         </div>
         <div className="animate-fade-up flex items-center justify-center">
           <div className="relative">
-            <div className="absolute inset-0 -z-10 translate-x-4 translate-y-4 rounded-3xl bg-primary/20" />
+            
             <div className="flex h-72 w-72 items-center justify-center rounded-3xl border border-border bg-card text-6xl font-semibold text-primary shadow-[var(--shadow-soft)] md:h-80 md:w-80">
-              AM
+              <CometCard>AM</CometCard>
+              
             </div>
           </div>
         </div>
       </div>
 
-      <div className="border-t border-border bg-secondary/40">
+      {/* <div className="border-t border-border bg-secondary/40">
         <div className="mx-auto max-w-6xl px-6 py-16">
           <h2 className="text-2xl font-semibold text-foreground">A quick intro</h2>
           <p className="mt-4 max-w-3xl text-muted-foreground">
             As a software engineer, I am passionate about building reliable and human-centered products. I enjoy learning new technologies and applying them to solve real-world problems. 
           </p>
         </div>
-      </div>
+      </div> */}
     </section>
+    </BackgroundLines>
+    </main>
   );
 }

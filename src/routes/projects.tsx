@@ -1,6 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ExternalLink, Github } from "lucide-react";
 import { projects } from "../lib/projects-data";
+import { ShootingStars } from "@/components/ui/shooting-stars";
+import { CometCard } from "@/components/ui/comet-card";
+import { BackgroundLines } from "@/components/ui/background-lines";
+import { StarsBackground } from "@/components/ui/stars-background";
 
 export const Route = createFileRoute("/projects")({
   head: () => ({
@@ -16,6 +20,9 @@ export const Route = createFileRoute("/projects")({
 
 function Projects() {
   return (
+    <main>
+      <StarsBackground></StarsBackground>
+    <BackgroundLines>
     <div className="mx-auto max-w-6xl px-6 py-16 md:py-24">
       <header className="animate-fade-up max-w-2xl">
         <h1 className="text-4xl font-semibold text-foreground md:text-5xl">Projects</h1>
@@ -27,6 +34,7 @@ function Projects() {
 
       <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {projects.map((p) => (
+          <CometCard>
           <article
             key={p.title}
             className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-[var(--shadow-card)] transition hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]"
@@ -40,6 +48,8 @@ function Projects() {
                 </div>
               )}
             </div>
+            <div className="container">
+              
             <div className="flex flex-1 flex-col p-6">
               <h3 className="text-lg font-semibold text-foreground">{p.title}</h3>
               <p className="mt-2 flex-1 text-sm text-muted-foreground">{p.description}</p>
@@ -53,29 +63,34 @@ function Projects() {
               <div className="mt-5 flex gap-2">
                 {p.demo && (
                   <a
-                    href={p.demo}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-full bg-primary px-3 py-2 text-xs font-medium text-primary-foreground transition hover:bg-primary/90"
+                  href={p.demo}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-full bg-primary px-3 py-2 text-xs font-medium text-primary-foreground transition hover:bg-primary/90"
                   >
                     <ExternalLink size={14} /> Live
                   </a>
                 )}
                 {p.repo && (
                   <a
-                    href={p.repo}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-full border border-border px-3 py-2 text-xs font-medium text-foreground transition hover:border-primary hover:text-primary"
+                  href={p.repo}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-full border border-border px-3 py-2 text-xs font-medium text-foreground transition hover:border-primary hover:text-primary"
                   >
                     <Github size={14} /> Code
                   </a>
                 )}
               </div>
             </div>
+        
+            </div>
           </article>
+          </CometCard>
         ))}
       </div>
     </div>
+    </BackgroundLines>
+    </main>
   );
 }

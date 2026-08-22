@@ -1,6 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { Mail, MapPin, Phone, Github, Linkedin, Send, CheckCircle2 } from "lucide-react";
+import { ShootingStars } from "@/components/ui/shooting-stars";
+import { StarsBackground } from "@/components/ui/stars-background";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -73,6 +75,9 @@ function Contact() {
     setForm({ ...form, [k]: ev.target.value });
 
   return (
+    <main>
+      <ShootingStars></ShootingStars>
+      <StarsBackground></StarsBackground>
     <div className="mx-auto max-w-6xl px-6 py-16 md:py-24">
       <header className="animate-fade-up max-w-2xl">
         <h1 className="text-4xl font-semibold text-foreground md:text-5xl">Let's talk</h1>
@@ -126,6 +131,7 @@ function Contact() {
         </aside>
       </div>
     </div>
+    </main>
   );
 }
 
