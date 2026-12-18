@@ -8,6 +8,8 @@ import ProjectsSection from "./sections/ProjectsSection";
 import CertificatesSection from "./sections/CertificatesSection";
 import ContactSection from "./sections/ContactSection";
 import catSVG from './assets/images/cat.svg';
+import { DotLottieReact } from '@lottiefiles/dotlottie-react';
+import contactAnimation from './assets/images/contact.lottie';
 
 const navigationItems = [
     { label: "Home", href: "#home" },
@@ -152,15 +154,18 @@ function App() {
 
                 <CertificatesSection />
 
-                {/* Remaining sections */}
+                {/* <ContactSection /> */}
+                <div className="contact-wrapper">
+                    <ContactSection />
 
-                {/* <SectionPlaceholder
-                    id="contact"
-                    number="06"
-                    title="Let's work together"
-                    description="Have a project or opportunity in mind? Get in touch."
-                /> */}
-                <ContactSection />
+                    <div className="contact-animation">
+                        <DotLottieReact
+                            src={contactAnimation}
+                            autoplay
+                            loop
+                        />
+                    </div>
+                </div>
             </main>
 
             <Footer />

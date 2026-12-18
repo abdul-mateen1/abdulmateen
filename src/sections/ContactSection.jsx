@@ -76,7 +76,7 @@ export default function ContactSection() {
   }
 
   return (
-    <section className="contact-section section-container">
+    <section className="contact-section section-container" id="contact">
       <div className="section-heading">
         <span className="section-number">06</span>
 
